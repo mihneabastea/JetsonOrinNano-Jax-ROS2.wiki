@@ -89,5 +89,5 @@ Now to get jax installed:
 pip3 install -e .
 ```
 
-The compilation process on an SSD will take around 3/4 hours so be patient if anything happens clear the bazel cache `sudo rm -rf /home/username/.cache/bazel and start the compilation again.
-`
+The compilation process on an SSD will take around 3/4 hours so be patient if anything happens clear the bazel cache `sudo rm -rf /home/username/.cache/bazel` and start the compilation again.
+
